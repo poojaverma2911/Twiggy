@@ -1,0 +1,16 @@
+# Render blueprint: one Docker web service serves the API, /mcp and the web app.
+services:
+  - type: web
+    name: twiggy-genie
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false          # set it in the Render dashboard, never in git
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: SIM_SECONDS_PER_MINUTE
+        value: "3"
+      - key: TWIGGY_DB
+        value: /data/twiggy.db

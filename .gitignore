@@ -1,0 +1,17 @@
+# secrets and local state: never commit these
+.env
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+
+# python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# node
+node_modules/
+frontend/dist/
