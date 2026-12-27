@@ -119,7 +119,6 @@ There is no real restaurant or rider. An order's status is a function of the tim
 | G2 Preference memory ("your usual") | Done (from past orders, shown in the sidebar) |
 | G3 Live tracking pushed into the chat UI | Done (SSE) |
 | Bonus: suggestions by time of day | Done (chips on the empty chat, IST) |
-| Bonus: dedicated Hinglish support, voice, group orders | Not done |
 
 ## Guardrails (M5)
 
