@@ -81,7 +81,9 @@ The policy is the same for both brains (written in the Gemini system prompt, imp
 - **Act** when profile defaults can fill the gaps (diet, allergens, city, budget), and say what was assumed.
 - **Always stop before `place_order`** and show the receipt. Edits ("make it two", "swap the paneer for something less spicy") change the existing cart with `add_to_cart(mode="set")` and re-preview.
 
-Two brains share one gateway: `GeminiBrain` (LLM function calling over the MCP tool schemas) and `RulesBrain` (deterministic planner). If Gemini fails on the first call of a turn (no key, quota, network) Genie falls back to the rules brain for that reply and says so in the UI.
+Two brains share one gateway: `GeminiBrain` (LLM function calling over the MCP tool schemas) and `RulesBrain` (deterministic planner). Gemini calls that fail with a temporary error (429 rate limit, 503 overload) are retried up to three times; a *daily* quota error is not retried. If Gemini still fails on the first call of a turn (no key, quota, network) Genie falls back to the rules brain for that reply and says so in the UI. If it fails later in a turn, the user sees a short "couldn't finish, please try again" message; nothing unsafe can happen in that case, because an order is only ever placed after a confirmed preview.
+
+**What is and is not enforced in code.** Safety (allergens, diet, confirmation, big orders, injection) is enforced in code. *Ask versus act* is behaviour: for Gemini it lives in the system prompt and is measured by the evals, not enforced. The evals showed why this matters: for "something nice" Gemini first searched instead of asking, and for a dish missing from the city's data it repeated the search eight times. The prompt now says that a request naming nothing searchable gets one question and no tool calls, and that one request gets at most three searches before Genie says what is missing and offers the closest dish. A hard code-level check (for example a vagueness detector in front of the LLM) is the next step if the prompt alone proves unreliable.
 
 ## Order lifecycle simulator
 
@@ -102,10 +104,14 @@ Per dish: `eta = prep_minutes + 5 (dispatch) + ceil(haversine_km / 22 km/h · 60
 | Delivery fee ₹0, prices tax-inclusive | "Under ₹300" is unambiguous for graders and users | Fee and tax lines in the receipt |
 | Rule-based brain next to the LLM | Free, reproducible evals and a demo that never breaks | Keep it as the fallback, add an LLM-as-judge eval set for the real model |
 | Allergen keyword net on dish names | Safety must survive a bad data row | Maintain from a food-safety taxonomy |
-| One in-memory rate limiter | Protects signup, login and the token endpoint | Redis-backed, per-token limits |
+| One in-memory rate limiter, keyed by client IP | Protects signup, login and the token endpoint | Redis-backed, per-token limits. Behind Render's proxy all callers can look like one IP unless `--proxy-headers` is enabled |
+| Gemini Flash-Lite on the free tier | Cheap and fast enough (p50 about 7 s per turn, about $0.004 per task at list price) | A stronger model or paid quota; the free tier allows about 500 requests per day, after which Genie uses the offline brain |
+| Keyword and state based eval grader | Deterministic, no second LLM to pay for | LLM-as-judge on top of the state checks (it wrongly failed honest Hinglish refusals and clarifying questions until the wording list was widened) |
 
 ## Known limitations
-- The Gemini brain has not been run against the live API in the build environment.
+- The Gemini brain was evaluated on `gemini-3.5-flash-lite` (free tier): 44/46 on the full run, 0 constraint violations. Replies vary a little between runs, and the full run was done with the earlier grader; the cases it failed (A4, A6) were re-run after the grader fix and passed.
+- It has been tried with MCP Inspector and the official Python client, not with Claude Desktop or Cursor.
+- On a free Render instance the SQLite file lives on ephemeral disk: users and orders reset on restart (the dataset and the demo user are re-created at start-up). A persistent disk fixes that.
 - No payment: orders are "pay on delivery".
 - Free text understanding in the offline brain is rule-based (English, light Hinglish confirmations such as "haan" and "kar do"), not a full language model.
 - The dataset has no desserts in Mumbai, Hyderabad or Chennai and no chicken biryani in Delhi or Pune; Genie says so or offers a clearly labelled alternative.
