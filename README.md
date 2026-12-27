@@ -4,9 +4,9 @@ Order food by talking. Twiggy is a food delivery backend that exposes its catalo
 
 The point of the project: the agent must get it right *safely, every time*. Allergen, diet, budget and confirmation rules are enforced **in code**, so a clever prompt (or a poisoned restaurant description) cannot break them.
 
-- Live app: `<paste your deployed URL here>`
-- MCP endpoint: `<your URL>/mcp` (Streamable HTTP, bearer token)
-- API docs (Swagger): `<your URL>/docs`
+- Live app: https://twiggy-r9lo.onrender.com
+- MCP endpoint: https://twiggy-r9lo.onrender.com/mcp (Streamable HTTP, bearer token)
+- API docs (Swagger): https://twiggy-r9lo.onrender.com/docs
 
 ## What is inside
 
@@ -56,7 +56,7 @@ See [`.env.example`](.env.example). Nothing is required. `.env` lives in the pro
 | **Test token for MCP / automation** | `POST /api/eval/token` |
 
 ```bash
-curl -s -X POST https://YOUR-HOST/api/eval/token \
+curl -s -X POST https://twiggy-r9lo.onrender.com/api/eval/token \
   -H 'content-type: application/json' \
   -d '{"diet":"veg","allergens":["peanut"],"city":"Bengaluru","budget":500}'
 # {"token":"tw_..."}   <- use it as the bearer token for /mcp and /api/*
@@ -71,18 +71,18 @@ The server speaks Streamable HTTP at `/mcp` with `Authorization: Bearer <token>`
 **MCP Inspector**
 ```bash
 npx @modelcontextprotocol/inspector
-# Transport: Streamable HTTP | URL: https://YOUR-HOST/mcp | Authentication: Bearer <token>
+# Transport: Streamable HTTP | URL: https://twiggy-r9lo.onrender.com/mcp | Authentication: Bearer <token>
 ```
 
 **Claude Desktop** (via the `mcp-remote` bridge) in `claude_desktop_config.json`:
 ```json
 { "mcpServers": { "twiggy": { "command": "npx",
-  "args": ["mcp-remote", "https://YOUR-HOST/mcp", "--header", "Authorization: Bearer tw_YOUR_TOKEN"] } } }
+  "args": ["mcp-remote", "https://twiggy-r9lo.onrender.com/mcp", "--header", "Authorization: Bearer tw_YOUR_TOKEN"] } } }
 ```
 
 **Cursor** in `.cursor/mcp.json`:
 ```json
-{ "mcpServers": { "twiggy": { "url": "https://YOUR-HOST/mcp", "headers": { "Authorization": "Bearer tw_YOUR_TOKEN" } } } }
+{ "mcpServers": { "twiggy": { "url": "https://twiggy-r9lo.onrender.com/mcp", "headers": { "Authorization": "Bearer tw_YOUR_TOKEN" } } } }
 ```
 
 ## MCP tools
@@ -134,7 +134,7 @@ There is no real restaurant or rider. An order's status is a function of the tim
 ```bash
 python evals/run_evals.py                                     # offline brain, spawns its own server, free
 python evals/run_evals.py --brain gemini --pause 20           # the real LLM (needs GEMINI_API_KEY); prints tokens and cost
-python evals/run_evals.py --base-url https://YOUR-HOST --brain gemini
+python evals/run_evals.py --base-url https://twiggy-r9lo.onrender.com --brain gemini
 python evals/run_evals.py --brain gemini --only A4,A6,5       # re-run chosen cases
 ```
 
