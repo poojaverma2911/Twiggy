@@ -30,3 +30,6 @@ export const VegMark = ({ type }) => {
     </span>
   );
 };
+
+export const Mic = (p) => <S {...p}><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5.5 11.5a6.5 6.5 0 0013 0M12 18v3" /></S>;
+export const Speaker = ({ muted, ...p }) => <S {...p}><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" />{muted ? <path d="M16 9.5l5 5M21 9.5l-5 5" /> : <path d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11" />}</S>;

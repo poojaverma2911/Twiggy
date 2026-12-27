@@ -119,6 +119,7 @@ There is no real restaurant or rider. An order's status is a function of the tim
 | G2 Preference memory ("your usual") | Done (from past orders, shown in the sidebar) |
 | G3 Live tracking pushed into the chat UI | Done (SSE) |
 | Bonus: suggestions by time of day | Done (chips on the empty chat, IST) |
+| Bonus: voice ordering (speech in and out) | Done. Mic button and "read replies aloud" toggle in the chat, using the browser's built-in speech features. Needs a browser that supports them (Chrome and Edge do); the buttons are hidden otherwise. Spoken text is never sent automatically while an order waits for "yes" |
 
 ## Guardrails (M5)
 
