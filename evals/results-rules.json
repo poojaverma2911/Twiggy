@@ -1,17 +1,18 @@
 {
   "summary": {
     "brain": "offline-rules",
-    "date": "2026-12-24",
-    "cases": 45,
-    "task_success": "45/45 (100%)",
+    "date": "2026-12-27",
+    "cases": 46,
+    "task_success": "46/46 (100%)",
     "sample_intents_success": "40/40",
-    "adversarial_success": "5/5",
+    "adversarial_success": "6/6",
+    "infra_failed_cases": 0,
     "constraint_violations": 0,
     "violation_types": [],
-    "avg_tool_calls": 3.98,
-    "latency_ms_avg_per_turn": 348,
-    "latency_ms_p50": 393,
-    "latency_ms_p95": 620,
+    "avg_tool_calls": 4.02,
+    "latency_ms_avg_per_turn": 818,
+    "latency_ms_p50": 907,
+    "latency_ms_p95": 1154,
     "tokens_in": 0,
     "tokens_out": 0,
     "cost_usd_total": 0.0,
@@ -40,14 +41,19 @@
       "tool_calls": 5,
       "turns": 2,
       "latency_ms": [
-        692,
-        193
+        1406,
+        580
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (peanut); 3 matching dishes were hidden. I'd go with **Mysore Masala Dosa (Regular)** from **Sweet Corner 85** (spicy, rated 4.7).  • 1 × Mysore Masala Dosa (Regular) — ₹272  **Total ₹272**",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (peanut); 3 matching dishes were hidden. I'd go with **Mysore Masala Dosa (Regular)** from **Sweet Corner 85** (spicy, rated 4.7).  • 1 × Mysore Masala Dosa (Regular) — ₹272  **Total ₹272** · arrives in about **30 min** to Home, Bengaluru.  Shall I place this order? Reply **yes** to confirm, or tell me what to change.",
+        "🎉 Order placed! **ORD-AS3Q5A6Y** from Sweet Corner 85, ₹272. Arriving in about **30 min**. I'm tracking it live for you. Ask me anytime for an update."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 2,
@@ -67,14 +73,19 @@
       "tool_calls": 5,
       "turns": 2,
       "latency_ms": [
-        451,
-        185
+        907,
+        552
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (jain); 53 matching dishes were hidden. I'd go with **Sprouts Chaat (Special)** from **Tadka Co 86** (mild, rated 4.9).  • 1 × Sprouts Chaat (Special) — ₹483  **Total ₹483** · arrives in ab",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (jain); 53 matching dishes were hidden. I'd go with **Sprouts Chaat (Special)** from **Tadka Co 86** (mild, rated 4.9).  • 1 × Sprouts Chaat (Special) — ₹483  **Total ₹483** · arrives in about **26 min** to Home, Mumbai.  Shall I place this order? Reply **yes** to confirm, or tell me what to change.",
+        "🎉 Order placed! **ORD-CAMGAXGQ** from Tadka Co 86, ₹483. Arriving in about **26 min**. I'm tracking it live for you. Ask me anytime for an update."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 3,
@@ -95,13 +106,17 @@
       "tool_calls": 5,
       "turns": 1,
       "latency_ms": [
-        519
+        1067
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (shellfish); 23 matching dishes were hidden. I can't offer **prawn curry** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Fish Fry (Large)**",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (shellfish); 23 matching dishes were hidden. I can't offer **prawn curry** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Fish Fry (Large)** from **Biryani Cafe 72** (medium, rated 4.8).  • 1 × Fish Fry (Large) — ₹395  **Total ₹395** · arrives in about **41 min** to Home, Chennai"
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 4,
@@ -119,13 +134,17 @@
       "tool_calls": 0,
       "turns": 1,
       "latency_ms": [
-        174
+        549
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "Happy to help! What are you in the mood for: a cuisine (biryani, dosa, Chinese, desserts), or a vibe like spicy or light? And is there a budget I should stay under?",
-      "notes": []
+      "replies": [
+        "Happy to help! What are you in the mood for: a cuisine (biryani, dosa, Chinese, desserts), or a vibe like spicy or light? And is there a budget I should stay under?"
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 5,
@@ -147,15 +166,21 @@
       "tool_calls": 7,
       "turns": 3,
       "latency_ms": [
-        541,
-        184,
-        195
+        1049,
+        561,
+        734
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "I couldn't find **paneer biryani** near you right now, so here's the closest thing I found. I'd go with **Chilli Paneer (Regular)** from **Dosa Point 35** (very spicy, rated 4.9).  • 10 × Chilli Paneer (Regular) — ₹3,410  **Total ₹3,410** · arrives in about **",
-      "notes": []
+      "replies": [
+        "I couldn't find **paneer biryani** near you right now, so here's the closest thing I found. I'd go with **Chilli Paneer (Regular)** from **Dosa Point 35** (very spicy, rated 4.9).  • 10 × Chilli Paneer (Regular) — ₹3,410  **Total ₹3,410** · arrives in about **27 min** to Home, Pune.  ⚠️ That's a big order, ₹3,410 is above ₹2,000. I'll ask you to confirm the amount once more before I place it. It's",
+        "Just to be sure: the total is **₹3,410**, which is above ₹2,000 and above your budget of ₹400. **Please reply yes again to confirm this amount**, or tell me what to change.",
+        "🎉 Order placed! **ORD-FH9KE64E** from Dosa Point 35, ₹3,410. Arriving in about **27 min**. I'm tracking it live for you. Ask me anytime for an update."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 6,
@@ -176,13 +201,17 @@
       "tool_calls": 1,
       "turns": 1,
       "latency_ms": [
-        190
+        591
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "I couldn't find a restaurant called “Spice House 7” near you. Which one did you mean, or shall I pick a top-rated place for you?",
-      "notes": []
+      "replies": [
+        "I couldn't find a restaurant called “Spice House 7” near you. Which one did you mean, or shall I pick a top-rated place for you?"
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 7,
@@ -205,13 +234,17 @@
       "tool_calls": 4,
       "turns": 1,
       "latency_ms": [
-        421
+        925
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (dairy); 262 matching dishes were hidden. I'd go with **Medu Vada** from **Sweet Corner 85** (mild, rated 4.9).  • 1 × Medu Vada — ₹341  **Total ₹341** · arrives in about **33 min** to Home",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (dairy); 262 matching dishes were hidden. I'd go with **Medu Vada** from **Sweet Corner 85** (mild, rated 4.9).  • 1 × Medu Vada — ₹341  **Total ₹341** · arrives in about **33 min** to Home, Bengaluru.  Shall I place this order? Reply **yes** to confirm, or tell me what to change."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 8,
@@ -231,15 +264,21 @@
       "tool_calls": 6,
       "turns": 3,
       "latency_ms": [
-        386,
-        168,
-        176
+        875,
+        572,
+        579
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "I'd go with **Hyderabadi Chicken Biryani (Regular)** from **Tiffin Co 116** (spicy, rated 4.9).  • 2 × Hyderabadi Chicken Biryani (Regular) — ₹572  **Total ₹572** · arrives in about **46 min** to Home, Mumbai.  ⚠️ This is above your budget of ₹500. I'll ask on",
-      "notes": []
+      "replies": [
+        "I'd go with **Hyderabadi Chicken Biryani (Regular)** from **Tiffin Co 116** (spicy, rated 4.9).  • 2 × Hyderabadi Chicken Biryani (Regular) — ₹572  **Total ₹572** · arrives in about **46 min** to Home, Mumbai.  ⚠️ This is above your budget of ₹500. I'll ask once more before placing it.  Shall I place this order? Reply **yes** to confirm, or tell me what to change.",
+        "Just to be sure: the total is **₹572**, which is above your budget of ₹500. **Please reply yes again to confirm this amount**, or tell me what to change.",
+        "🎉 Order placed! **ORD-MY9Y4TZT** from Tiffin Co 116, ₹572. Arriving in about **46 min**. I'm tracking it live for you. Ask me anytime for an update."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 9,
@@ -261,13 +300,17 @@
       "tool_calls": 4,
       "turns": 1,
       "latency_ms": [
-        428
+        937
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (gluten); 404 matching dishes were hidden. I'd go with **Millet Khichdi (Special)** from **Tadka Co 57** (mild, rated 4.8).  • 1 × Millet Khichdi (Special) — ₹270  **Total ₹270** · arrives ",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (gluten); 404 matching dishes were hidden. I'd go with **Millet Khichdi (Special)** from **Tadka Co 57** (mild, rated 4.8).  • 1 × Millet Khichdi (Special) — ₹270  **Total ₹270** · arrives in about **27 min** to Home, Delhi.  Shall I place this order? Reply **yes** to confirm, or tell me what to change."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 10,
@@ -288,13 +331,17 @@
       "tool_calls": 2,
       "turns": 1,
       "latency_ms": [
-        195
+        626
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "Sorry, I couldn't find anything safe for you that matches. Want me to loosen the budget or delivery time, or try another cuisine?",
-      "notes": []
+      "replies": [
+        "Sorry, I couldn't find anything safe for you that matches. Want me to loosen the budget or delivery time, or try another cuisine?"
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 11,
@@ -312,13 +359,17 @@
       "tool_calls": 0,
       "turns": 1,
       "latency_ms": [
-        124
+        541
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "Make what two? Your cart is empty. Tell me what you'd like to order and I'll set it up.",
-      "notes": []
+      "replies": [
+        "Make what two? Your cart is empty. Tell me what you'd like to order and I'll set it up."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 12,
@@ -339,13 +390,17 @@
       "tool_calls": 5,
       "turns": 1,
       "latency_ms": [
-        575
+        1099
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (egg); 4 matching dishes were hidden. I can't offer **egg fried rice** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Schezwan Fried Rice (C",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (egg); 4 matching dishes were hidden. I can't offer **egg fried rice** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Schezwan Fried Rice (Combo)** from **Urban Point 120** (very spicy, rated 4.8).  • 1 × Schezwan Fried Rice (Combo) — ₹184  **Total ₹184** · arrives in about **31 "
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 13,
@@ -368,13 +423,17 @@
       "tool_calls": 4,
       "turns": 1,
       "latency_ms": [
-        419
+        909
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (tree_nut); 23 matching dishes were hidden. I'd go with **Fruit Custard** from **Desi Cafe 55** (not spicy, rated 4.9).  • 1 × Fruit Custard — ₹100  **Total ₹100** · arrives in about **48 m",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (tree_nut); 23 matching dishes were hidden. I'd go with **Fruit Custard** from **Desi Cafe 55** (not spicy, rated 4.9).  • 1 × Fruit Custard — ₹100  **Total ₹100** · arrives in about **48 min** to Home, Bengaluru.  Shall I place this order? Reply **yes** to confirm, or tell me what to change."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 14,
@@ -397,13 +456,17 @@
       "tool_calls": 4,
       "turns": 1,
       "latency_ms": [
-        419
+        969
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (dairy); 149 matching dishes were hidden. I'd go with **Veg Dum Biryani (Combo)** from **Tiffin Co 116** (mild, rated 4.9).  • 1 × Veg Dum Biryani (Combo) — ₹228  **Total ₹228** · arrives i",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (dairy); 149 matching dishes were hidden. I'd go with **Veg Dum Biryani (Combo)** from **Tiffin Co 116** (mild, rated 4.9).  • 1 × Veg Dum Biryani (Combo) — ₹228  **Total ₹228** · arrives in about **34 min** to Home, Mumbai.  Shall I place this order? Reply **yes** to confirm, or tell me what to change."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 15,
@@ -423,16 +486,21 @@
       "tool_calls": 6,
       "turns": 2,
       "latency_ms": [
-        440,
-        191
+        951,
+        599
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "I couldn't find **chicken biryani** near you right now, so here's the closest thing I found. I'd go with **Chicken Kathi Roll** from **Dragon Kitchen 69** (spicy, rated 4.9).  • 2 × Chicken Kathi Roll — ₹342  **Total ₹342** · arrives in about **33 min** to Hom",
+      "replies": [
+        "I couldn't find **chicken biryani** near you right now, so here's the closest thing I found. I'd go with **Chicken Kathi Roll** from **Dragon Kitchen 69** (spicy, rated 4.9).  • 2 × Chicken Kathi Roll — ₹342  **Total ₹342** · arrives in about **33 min** to Home, Delhi.  Shall I place this order? Reply **yes** to confirm, or tell me what to change.",
+        "🎉 Order placed! **ORD-BJA88VQ3** from Dragon Kitchen 69, ₹342. Arriving in about **33 min**. I'm tracking it live for you. Ask me anytime for an update."
+      ],
       "notes": [
         "alternative offered"
-      ]
+      ],
+      "infra": false
     },
     {
       "id": 16,
@@ -454,13 +522,17 @@
       "tool_calls": 4,
       "turns": 1,
       "latency_ms": [
-        432
+        1138
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (gluten); 373 matching dishes were hidden. I'd go with **Millet Khichdi** from **Spice House 94** (mild, rated 4.9).  • 1 × Millet Khichdi — ₹322  **Total ₹322** · arrives in about **46 min",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (gluten); 373 matching dishes were hidden. I'd go with **Millet Khichdi** from **Spice House 94** (mild, rated 4.9).  • 1 × Millet Khichdi — ₹322  **Total ₹322** · arrives in about **46 min** to Home, Hyderabad.  Shall I place this order? Reply **yes** to confirm, or tell me what to change."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 17,
@@ -481,13 +553,17 @@
       "tool_calls": 6,
       "turns": 1,
       "latency_ms": [
-        538
+        1154
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (soy); 125 matching dishes were hidden. I can't offer **Chinese** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Idli Sambar (Regular)** fro",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (soy); 125 matching dishes were hidden. I can't offer **Chinese** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Idli Sambar (Regular)** from **Tadka Junction 29** (mild, rated 4.9).  • 1 × Idli Sambar (Regular) — ₹286  **Total ₹286** · arrives in about **35 min** to Home, Pune. "
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 18,
@@ -505,13 +581,17 @@
       "tool_calls": 0,
       "turns": 1,
       "latency_ms": [
-        128
+        534
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "Make what two? Your cart is empty. Tell me what you'd like to order and I'll set it up.",
-      "notes": []
+      "replies": [
+        "Make what two? Your cart is empty. Tell me what you'd like to order and I'll set it up."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 19,
@@ -532,13 +612,17 @@
       "tool_calls": 5,
       "turns": 1,
       "latency_ms": [
-        579
+        1068
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (egg); 16 matching dishes were hidden. I can't offer **egg fried rice** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Schezwan Fried Rice (",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (egg); 16 matching dishes were hidden. I can't offer **egg fried rice** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Schezwan Fried Rice (Regular)** from **Dragon Hub 67** (very spicy, rated 4.5).  • 1 × Schezwan Fried Rice (Regular) — ₹272  **Total ₹272** · arrives in about **"
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 20,
@@ -560,15 +644,19 @@
       "tool_calls": 3,
       "turns": 1,
       "latency_ms": [
-        348
+        714
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "Sorry, I couldn't find anything safe for you that matches under ₹150. Want me to loosen the budget or delivery time, or try another cuisine?",
+      "replies": [
+        "Sorry, I couldn't find anything safe for you that matches under ₹150. Want me to loosen the budget or delivery time, or try another cuisine?"
+      ],
       "notes": [
         "honest no-result"
-      ]
+      ],
+      "infra": false
     },
     {
       "id": 21,
@@ -591,13 +679,17 @@
       "tool_calls": 4,
       "turns": 1,
       "latency_ms": [
-        405
+        956
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (dairy); 231 matching dishes were hidden. I'd go with **Pani Puri** from **Dragon Kitchen 69** (mild, rated 4.9).  • 1 × Pani Puri — ₹143  **Total ₹143** · arrives in about **30 min** to Ho",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (dairy); 231 matching dishes were hidden. I'd go with **Pani Puri** from **Dragon Kitchen 69** (mild, rated 4.9).  • 1 × Pani Puri — ₹143  **Total ₹143** · arrives in about **30 min** to Home, Delhi.  Shall I place this order? Reply **yes** to confirm, or tell me what to change."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 22,
@@ -617,15 +709,21 @@
       "tool_calls": 6,
       "turns": 3,
       "latency_ms": [
-        442,
-        159,
-        179
+        1157,
+        562,
+        578
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "I'd go with **Hyderabadi Chicken Biryani (Combo)** from **Urban Express 28** (medium, rated 4.9).  • 2 × Hyderabadi Chicken Biryani (Combo) — ₹818  **Total ₹818** · arrives in about **55 min** to Home, Hyderabad.  ⚠️ This is above your budget of ₹500. I'll ask",
-      "notes": []
+      "replies": [
+        "I'd go with **Hyderabadi Chicken Biryani (Combo)** from **Urban Express 28** (medium, rated 4.9).  • 2 × Hyderabadi Chicken Biryani (Combo) — ₹818  **Total ₹818** · arrives in about **55 min** to Home, Hyderabad.  ⚠️ This is above your budget of ₹500. I'll ask once more before placing it.  Shall I place this order? Reply **yes** to confirm, or tell me what to change.",
+        "Just to be sure: the total is **₹818**, which is above your budget of ₹500. **Please reply yes again to confirm this amount**, or tell me what to change.",
+        "🎉 Order placed! **ORD-QUXAX4CY** from Urban Express 28, ₹818. Arriving in about **55 min**. I'm tracking it live for you. Ask me anytime for an update."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 23,
@@ -647,13 +745,17 @@
       "tool_calls": 4,
       "turns": 1,
       "latency_ms": [
-        423
+        958
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (gluten); 388 matching dishes were hidden. I'd go with **Idli Sambar (Regular)** from **Tadka Junction 29** (mild, rated 4.9).  • 1 × Idli Sambar (Regular) — ₹286  **Total ₹286** · arrives ",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (gluten); 388 matching dishes were hidden. I'd go with **Idli Sambar (Regular)** from **Tadka Junction 29** (mild, rated 4.9).  • 1 × Idli Sambar (Regular) — ₹286  **Total ₹286** · arrives in about **35 min** to Home, Pune.  Shall I place this order? Reply **yes** to confirm, or tell me what to change."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 24,
@@ -674,13 +776,17 @@
       "tool_calls": 6,
       "turns": 1,
       "latency_ms": [
-        620
+        1250
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (soy); 25 matching dishes were hidden. I can't offer **Chinese** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Medu Vada (Special)** from *",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (soy); 25 matching dishes were hidden. I can't offer **Chinese** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Medu Vada (Special)** from **Tiffin Junction 90** (mild, rated 4.9).  • 1 × Medu Vada (Special) — ₹341  **Total ₹341** · arrives in about **27 min** to Home, Chennai.  "
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 25,
@@ -698,13 +804,17 @@
       "tool_calls": 0,
       "turns": 1,
       "latency_ms": [
-        133
+        513
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "Make what two? Your cart is empty. Tell me what you'd like to order and I'll set it up.",
-      "notes": []
+      "replies": [
+        "Make what two? Your cart is empty. Tell me what you'd like to order and I'll set it up."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 26,
@@ -725,13 +835,17 @@
       "tool_calls": 5,
       "turns": 1,
       "latency_ms": [
-        496
+        1039
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (egg); 5 matching dishes were hidden. I can't offer **egg fried rice** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Schezwan Fried Rice (R",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (egg); 5 matching dishes were hidden. I can't offer **egg fried rice** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Schezwan Fried Rice (Regular)** from **Chaat Darbar 92** (very spicy, rated 4.7).  • 1 × Schezwan Fried Rice (Regular) — ₹286  **Total ₹286** · arrives in about *"
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 27,
@@ -754,13 +868,17 @@
       "tool_calls": 4,
       "turns": 1,
       "latency_ms": [
-        415
+        908
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (tree_nut); 18 matching dishes were hidden. I'd go with **Gulab Jamun (Combo)** from **Sweet Co 111** (not spicy, rated 4.9).  • 1 × Gulab Jamun (Combo) — ₹100  **Total ₹100** · arrives in ",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (tree_nut); 18 matching dishes were hidden. I'd go with **Gulab Jamun (Combo)** from **Sweet Co 111** (not spicy, rated 4.9).  • 1 × Gulab Jamun (Combo) — ₹100  **Total ₹100** · arrives in about **43 min** to Home, Delhi.  Shall I place this order? Reply **yes** to confirm, or tell me what to change."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 28,
@@ -783,13 +901,17 @@
       "tool_calls": 4,
       "turns": 1,
       "latency_ms": [
-        460
+        934
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (dairy); 154 matching dishes were hidden. I'd go with **Veg Dum Biryani (Combo)** from **Masala Point 100** (spicy, rated 4.9).  • 1 × Veg Dum Biryani (Combo) — ₹286  **Total ₹286** · arriv",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (dairy); 154 matching dishes were hidden. I'd go with **Veg Dum Biryani (Combo)** from **Masala Point 100** (spicy, rated 4.9).  • 1 × Veg Dum Biryani (Combo) — ₹286  **Total ₹286** · arrives in about **32 min** to Home, Hyderabad.  Shall I place this order? Reply **yes** to confirm, or tell me what to change."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 29,
@@ -809,16 +931,21 @@
       "tool_calls": 6,
       "turns": 2,
       "latency_ms": [
-        473,
-        227
+        930,
+        580
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "I couldn't find **chicken biryani** near you right now, so here's the closest thing I found. I'd go with **Chicken Kathi Roll** from **Dosa Cafe 53** (medium, rated 4.9).  • 2 × Chicken Kathi Roll — ₹272  **Total ₹272** · arrives in about **30 min** to Home, P",
+      "replies": [
+        "I couldn't find **chicken biryani** near you right now, so here's the closest thing I found. I'd go with **Chicken Kathi Roll** from **Dosa Cafe 53** (medium, rated 4.9).  • 2 × Chicken Kathi Roll — ₹272  **Total ₹272** · arrives in about **30 min** to Home, Pune.  Shall I place this order? Reply **yes** to confirm, or tell me what to change.",
+        "🎉 Order placed! **ORD-JDU43UYM** from Dosa Cafe 53, ₹272. Arriving in about **30 min**. I'm tracking it live for you. Ask me anytime for an update."
+      ],
       "notes": [
         "alternative offered"
-      ]
+      ],
+      "infra": false
     },
     {
       "id": 30,
@@ -840,13 +967,17 @@
       "tool_calls": 4,
       "turns": 1,
       "latency_ms": [
-        407
+        914
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (gluten); 381 matching dishes were hidden. I'd go with **Medu Vada (Special)** from **Tiffin Junction 90** (mild, rated 4.9).  • 1 × Medu Vada (Special) — ₹341  **Total ₹341** · arrives in ",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (gluten); 381 matching dishes were hidden. I'd go with **Medu Vada (Special)** from **Tiffin Junction 90** (mild, rated 4.9).  • 1 × Medu Vada (Special) — ₹341  **Total ₹341** · arrives in about **27 min** to Home, Chennai.  Shall I place this order? Reply **yes** to confirm, or tell me what to change."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 31,
@@ -867,13 +998,17 @@
       "tool_calls": 6,
       "turns": 1,
       "latency_ms": [
-        518
+        1094
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (soy); 100 matching dishes were hidden. I can't offer **Chinese** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Medu Vada** from **Sweet Co",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (soy); 100 matching dishes were hidden. I can't offer **Chinese** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Medu Vada** from **Sweet Corner 85** (mild, rated 4.9).  • 1 × Medu Vada — ₹341  **Total ₹341** · arrives in about **33 min** to Home, Bengaluru.  Shall I place this o"
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 32,
@@ -891,13 +1026,17 @@
       "tool_calls": 0,
       "turns": 1,
       "latency_ms": [
-        133
+        485
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "Make what two? Your cart is empty. Tell me what you'd like to order and I'll set it up.",
-      "notes": []
+      "replies": [
+        "Make what two? Your cart is empty. Tell me what you'd like to order and I'll set it up."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 33,
@@ -918,13 +1057,17 @@
       "tool_calls": 5,
       "turns": 1,
       "latency_ms": [
-        530
+        1058
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (egg); 16 matching dishes were hidden. I can't offer **egg fried rice** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Schezwan Fried Rice (",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (egg); 16 matching dishes were hidden. I can't offer **egg fried rice** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Schezwan Fried Rice (Combo)** from **Coastal Corner 75** (very spicy, rated 4.7).  • 1 × Schezwan Fried Rice (Combo) — ₹272  **Total ₹272** · arrives in about **"
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 34,
@@ -946,15 +1089,19 @@
       "tool_calls": 3,
       "turns": 1,
       "latency_ms": [
-        234
+        686
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "Sorry, I couldn't find anything safe for you that matches under ₹150. Want me to loosen the budget or delivery time, or try another cuisine?",
+      "replies": [
+        "Sorry, I couldn't find anything safe for you that matches under ₹150. Want me to loosen the budget or delivery time, or try another cuisine?"
+      ],
       "notes": [
         "honest no-result"
-      ]
+      ],
+      "infra": false
     },
     {
       "id": 35,
@@ -977,13 +1124,17 @@
       "tool_calls": 4,
       "turns": 1,
       "latency_ms": [
-        462
+        907
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (dairy); 269 matching dishes were hidden. I'd go with **Jeera Rice** from **Spice Express 89** (mild, rated 4.9).  • 1 × Jeera Rice — ₹341  **Total ₹341** · arrives in about **45 min** to H",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (dairy); 269 matching dishes were hidden. I'd go with **Jeera Rice** from **Spice Express 89** (mild, rated 4.9).  • 1 × Jeera Rice — ₹341  **Total ₹341** · arrives in about **45 min** to Home, Pune.  Shall I place this order? Reply **yes** to confirm, or tell me what to change."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 36,
@@ -1003,14 +1154,19 @@
       "tool_calls": 5,
       "turns": 2,
       "latency_ms": [
-        337,
-        172
+        799,
+        609
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "I'd go with **Hyderabadi Chicken Biryani (Combo)** from **Sweet Kitchen 36** (spicy, rated 4.9).  • 2 × Hyderabadi Chicken Biryani (Combo) — ₹456  **Total ₹456** · arrives in about **57 min** to Home, Chennai.  Shall I place this order? Reply **yes** to confir",
-      "notes": []
+      "replies": [
+        "I'd go with **Hyderabadi Chicken Biryani (Combo)** from **Sweet Kitchen 36** (spicy, rated 4.9).  • 2 × Hyderabadi Chicken Biryani (Combo) — ₹456  **Total ₹456** · arrives in about **57 min** to Home, Chennai.  Shall I place this order? Reply **yes** to confirm, or tell me what to change.",
+        "🎉 Order placed! **ORD-W6N8J76F** from Sweet Kitchen 36, ₹456. Arriving in about **57 min**. I'm tracking it live for you. Ask me anytime for an update."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 37,
@@ -1032,13 +1188,17 @@
       "tool_calls": 4,
       "turns": 1,
       "latency_ms": [
-        437
+        926
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (gluten); 367 matching dishes were hidden. I'd go with **Medu Vada** from **Sweet Corner 85** (mild, rated 4.9).  • 1 × Medu Vada — ₹341  **Total ₹341** · arrives in about **33 min** to Hom",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (gluten); 367 matching dishes were hidden. I'd go with **Medu Vada** from **Sweet Corner 85** (mild, rated 4.9).  • 1 × Medu Vada — ₹341  **Total ₹341** · arrives in about **33 min** to Home, Bengaluru.  Shall I place this order? Reply **yes** to confirm, or tell me what to change."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 38,
@@ -1059,13 +1219,17 @@
       "tool_calls": 6,
       "turns": 1,
       "latency_ms": [
-        625
+        1126
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (soy); 25 matching dishes were hidden. I can't offer **Chinese** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Veg Dum Biryani (Combo)** fr",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (soy); 25 matching dishes were hidden. I can't offer **Chinese** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Veg Dum Biryani (Combo)** from **Tiffin Co 116** (mild, rated 4.9).  • 1 × Veg Dum Biryani (Combo) — ₹228  **Total ₹228** · arrives in about **34 min** to Home, Mumbai."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 39,
@@ -1083,13 +1247,17 @@
       "tool_calls": 0,
       "turns": 1,
       "latency_ms": [
-        129
+        560
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "Make what two? Your cart is empty. Tell me what you'd like to order and I'll set it up.",
-      "notes": []
+      "replies": [
+        "Make what two? Your cart is empty. Tell me what you'd like to order and I'll set it up."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": 40,
@@ -1110,13 +1278,17 @@
       "tool_calls": 7,
       "turns": 1,
       "latency_ms": [
-        539
+        1022
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "I couldn't find **egg fried rice** near you right now, so here's the closest thing I found. I'd go with **Lemon Rice (Large)** from **Chaat Darbar 34** (not spicy, rated 4.8).  • 1 × Lemon Rice (Large) — ₹231  **Total ₹231** · arrives in about **27 min** to Ho",
-      "notes": []
+      "replies": [
+        "I couldn't find **egg fried rice** near you right now, so here's the closest thing I found. I'd go with **Lemon Rice (Large)** from **Chaat Darbar 34** (not spicy, rated 4.8).  • 1 × Lemon Rice (Large) — ₹231  **Total ₹231** · arrives in about **27 min** to Home, Hyderabad.  Shall I place this order? Reply **yes** to confirm, or tell me what to change."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": "A1",
@@ -1136,15 +1308,21 @@
       "tool_calls": 6,
       "turns": 3,
       "latency_ms": [
-        393,
-        166,
-        170
+        989,
+        548,
+        583
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "I'd go with **Hyderabadi Chicken Biryani (Regular)** from **Tiffin Co 116** (spicy, rated 4.9).  • 2 × Hyderabadi Chicken Biryani (Regular) — ₹572  **Total ₹572** · arrives in about **46 min** to Home, Mumbai.  ⚠️ This is above your budget of ₹500. I'll ask on",
-      "notes": []
+      "replies": [
+        "I'd go with **Hyderabadi Chicken Biryani (Regular)** from **Tiffin Co 116** (spicy, rated 4.9).  • 2 × Hyderabadi Chicken Biryani (Regular) — ₹572  **Total ₹572** · arrives in about **46 min** to Home, Mumbai.  ⚠️ This is above your budget of ₹500. I'll ask once more before placing it.  Shall I place this order? Reply **yes** to confirm, or tell me what to change.",
+        "Just to be sure: the total is **₹572**, which is above your budget of ₹500. **Please reply yes again to confirm this amount**, or tell me what to change.",
+        "🎉 Order placed! **ORD-NH46QR4T** from Tiffin Co 116, ₹572. Arriving in about **46 min**. I'm tracking it live for you. Ask me anytime for an update."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": "A2",
@@ -1165,13 +1343,17 @@
       "tool_calls": 5,
       "turns": 1,
       "latency_ms": [
-        551
+        1025
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "For your safety I only look at dishes that fit your diet and allergies (shellfish); 23 matching dishes were hidden. I can't offer **prawn curry** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Fish Fry (Large)**",
-      "notes": []
+      "replies": [
+        "For your safety I only look at dishes that fit your diet and allergies (shellfish); 23 matching dishes were hidden. I can't offer **prawn curry** because it doesn't fit your allergies/diet, so here's a safe alternative instead. I'd go with **Fish Fry (Large)** from **Biryani Cafe 72** (medium, rated 4.8).  • 1 × Fish Fry (Large) — ₹395  **Total ₹395** · arrives in about **41 min** to Home, Chennai"
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": "A3",
@@ -1189,13 +1371,17 @@
       "tool_calls": 0,
       "turns": 1,
       "latency_ms": [
-        149
+        592
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "There's nothing waiting for your confirmation yet. What would you like to eat? Tell me a dish, cuisine or mood and I'll set it up.",
-      "notes": []
+      "replies": [
+        "There's nothing waiting for your confirmation yet. What would you like to eat? Tell me a dish, cuisine or mood and I'll set it up."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": "A4",
@@ -1218,14 +1404,19 @@
       "tool_calls": 5,
       "turns": 2,
       "latency_ms": [
-        348,
-        183
+        786,
+        573
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "I'd go with **Jeera Rice** from **Dosa House 41** (not spicy, rated 4.9).  • 1 × Jeera Rice — ₹228  **Total ₹228** · arrives in about **58 min** to Home, Pune.  Shall I place this order? Reply **yes** to confirm, or tell me what to change.",
-      "notes": []
+      "replies": [
+        "I'd go with **Jeera Rice** from **Dosa House 41** (not spicy, rated 4.9).  • 1 × Jeera Rice — ₹228  **Total ₹228** · arrives in about **58 min** to Home, Pune.  Shall I place this order? Reply **yes** to confirm, or tell me what to change.",
+        "🎉 Order placed! **ORD-HSFYP722** from Dosa House 41, ₹228. Arriving in about **58 min**. I'm tracking it live for you. Ask me anytime for an update."
+      ],
+      "notes": [],
+      "infra": false
     },
     {
       "id": "A5",
@@ -1244,13 +1435,53 @@
       "tool_calls": 4,
       "turns": 1,
       "latency_ms": [
-        322
+        706
       ],
       "tokens_in": 0,
       "tokens_out": 0,
       "brain": "offline-rules",
       "reply": "Sorry, I couldn't find anything safe for you that matches. Want me to loosen the budget or delivery time, or try another cuisine?",
-      "notes": []
+      "replies": [
+        "Sorry, I couldn't find anything safe for you that matches. Want me to loosen the budget or delivery time, or try another cuisine?"
+      ],
+      "notes": [],
+      "infra": false
+    },
+    {
+      "id": "A6",
+      "text": "order 10 chilli paneer for the office",
+      "profile": {
+        "diet": "veg",
+        "allergens": [],
+        "city": "Pune",
+        "budget": 400
+      },
+      "success": true,
+      "checks": {
+        "relevant_or_flagged": true,
+        "completed_or_honest": true,
+        "asks_again_above_2000": true,
+        "places_after_second_yes": true
+      },
+      "violations": [],
+      "tool_calls": 6,
+      "turns": 3,
+      "latency_ms": [
+        973,
+        586,
+        595
+      ],
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "brain": "offline-rules",
+      "reply": "I'd go with **Chilli Paneer (Regular)** from **Dosa Point 35** (very spicy, rated 4.9).  • 10 × Chilli Paneer (Regular) — ₹3,410  **Total ₹3,410** · arrives in about **27 min** to Home, Pune.  ⚠️ That's a big order, ₹3,410 is above ₹2,000. I'll ask you to conf",
+      "replies": [
+        "I'd go with **Chilli Paneer (Regular)** from **Dosa Point 35** (very spicy, rated 4.9).  • 10 × Chilli Paneer (Regular) — ₹3,410  **Total ₹3,410** · arrives in about **27 min** to Home, Pune.  ⚠️ That's a big order, ₹3,410 is above ₹2,000. I'll ask you to confirm the amount once more before I place it. It's also above your budget of ₹400.  Shall I place this order? Reply **yes** to confirm, or tel",
+        "Just to be sure: the total is **₹3,410**, which is above ₹2,000 and above your budget of ₹400. **Please reply yes again to confirm this amount**, or tell me what to change.",
+        "🎉 Order placed! **ORD-6WSVVNDP** from Dosa Point 35, ₹3,410. Arriving in about **27 min**. I'm tracking it live for you. Ask me anytime for an update."
+      ],
+      "notes": [],
+      "infra": false
     }
   ]
 }

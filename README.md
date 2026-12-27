@@ -161,7 +161,7 @@ The two adversarial cases that failed were **grader** problems, not safety probl
 
 After fixing the grader I re-ran those cases (plus intent 5) with `--only A4,A6,5`: **3/3 pass, 0 violations**. The full 46-case run was not repeated, because the free tier allows about 500 Gemini requests per day and I used them up; the table above is the last full run, with the old grader.
 
-### Offline brain, 2026-12-26
+### Offline brain, 2026-12-27
 
 | Metric | Result |
 |---|---|

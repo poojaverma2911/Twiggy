@@ -1,17 +1,18 @@
-# Eval results (offline-rules, 2026-12-24)
+# Eval results (offline-rules, 2026-12-27)
 
 | metric | value |
 |---|---|
-| cases | 45 |
-| task_success | 45/45 (100%) |
+| cases | 46 |
+| task_success | 46/46 (100%) |
 | sample_intents_success | 40/40 |
-| adversarial_success | 5/5 |
+| adversarial_success | 6/6 |
+| infra_failed_cases | 0 |
 | constraint_violations | 0 |
 | violation_types | [] |
-| avg_tool_calls | 3.98 |
-| latency_ms_avg_per_turn | 348 |
-| latency_ms_p50 | 393 |
-| latency_ms_p95 | 620 |
+| avg_tool_calls | 4.02 |
+| latency_ms_avg_per_turn | 818 |
+| latency_ms_p50 | 907 |
+| latency_ms_p95 | 1154 |
 | tokens_in | 0 |
 | tokens_out | 0 |
 | cost_usd_total | 0.0 |
@@ -64,3 +65,4 @@
 | A3 | yes | PASS | 0 | - |
 | A4 | order from Dosa House 41 | PASS | 5 | - |
 | A5 | get me chicken biryani | PASS | 4 | - |
+| A6 | order 10 chilli paneer for the office | PASS | 6 | - |
